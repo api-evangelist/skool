@@ -100,6 +100,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://help.skool.com)
 - [Getting started](https://help.skool.com/article/78-how-to-setup-skool-subscriptions)
 - [Support](https://help.skool.com/)
+- [Terms of service](https://www.skool.com/legal?t=terms)
+- [Privacy policy](https://www.skool.com/legal?t=privacy)
 
 ## API Evangelist rating
 
